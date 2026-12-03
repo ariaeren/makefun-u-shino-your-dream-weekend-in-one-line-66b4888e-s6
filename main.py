@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "No alarm, no schedule but the tide, no pager but the kettle: "
-    "gulls arguing on the roof, a cat who decides I'm his, and Monday only a rumor."
+    "48 hours, no alarm, no pager but the kettle: "
+    "gulls arguing, a cat who decides I'm his."
 )
 
 
